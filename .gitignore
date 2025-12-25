@@ -205,3 +205,46 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# macOS
+.DS_Store
+
+# VS Code / IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Tests / coverage
+.pytest_cache/
+.tox/
+.coverage*
+htmlcov/
+
+# Logs
+*.log
+logs/
+
+# Env / secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*.tfvars
+*.auto.tfvars
+# Keep provider lock file
+!.terraform.lock.hcl
+
+# Lambda build artifacts
+dist/*.zip
+
+# OS
+Thumbs.db
